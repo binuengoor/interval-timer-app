@@ -1,91 +1,153 @@
 - id: _9e4msr0ho
-  name: Shoulder PT
+  name: Shoulder PT Daily
   exercises:
-    - id: _ex001
-      name: Supine Wand Flexion (Shoulder)
+    - id: _ex006
+      name: Modified Doorway Stretch
       notes: >-
-        Lie on your back and hold a wand or cane as pictured. Slowly raise the
-        wand towards overhead. Use your unaffected arm to assist with the
-        movement.
-      sets: 2
-      reps: 10
-      workTime: 10
-      restTime: 0
-      images:
-        - >-
-          https://ptsdev.s3.amazonaws.com/assets/new_images/bdf0f27d-69ec-4fd7-be8d-eb9cd435b325.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYL4XK7BB2RNDOA72%2F20260719%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260719T005730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=3e205c1a82d4d9599df93e9b0d78ad830280529161d6f43baeb654af749d9e9a
-        - >-
-          https://ptsdev.s3.amazonaws.com/assets/new_images/c650dfe3-df05-40cc-92a4-3fac34791bd3.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYL4XK7BB2RNDOA72%2F20260719%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260719T005730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=1b842a81a46b58b16dad0dae4e73c81f7c8240f2cd9bacfd6d037f1eea78f6ce
-      youtubeUrl: http://www.youtube.com/watch?v=LKE2CQfu9WQ
-    - id: _ex002
-      name: Wall slides with roller
-      notes: >-
-        Don't use a roller. Just slide your hand up the wall or walk through a
-        doorway for more stretch
-      sets: 1
-      reps: 5
+        Stand in a doorway and place your forearm on the frame. Crucial Rule:
+        Your elbow must be below your shoulder height to avoid pinching the
+        biceps. Gently step forward until you feel a stretch across your chest.
+        Hold for 30 seconds.
+      sets: 3
+      reps: 1
       workTime: 30
-      restTime: 0
+      restTime: 15
       images:
         - >-
-          https://healthcareblocks-storage-prompttherapy-1698.s3.us-west-2.amazonaws.com/31615/f8834f43-0f4c-48b6-a009-221bbf0a8b37.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARVSXA3ZDLKKEKKRS%2F20260719%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260719T005730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=79f77cd3fa359f4d495e41f560d79b3e3daee840c07b1f0ebeba4bc458f4e06b
-      youtubeUrl: http://www.youtube.com/watch?v=i_0zLUcE-zk
-    - id: _ex003
-      name: Shoulder Abduction Wall Slide with Towel
-      notes: >-
-        Don't use a towel. Stand to the side and with a straight arm slowly
-        slide the arm up and down. Repeat for the desired number of reps.
-      sets: 1
-      reps: 5
-      workTime: 30
-      restTime: 0
-      images:
-        - >-
-          https://ptsdev.s3.amazonaws.com/assets/new_images/eca7af1d-ef24-427d-b3fe-763d8efeff55.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYL4XK7BB2RNDOA72%2F20260719%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260719T005730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=43ec355047b6dcfb6780b14c1e0aa6df3fd0df3e7d9660b8397f36f3aafb4aab
-        - >-
-          https://ptsdev.s3.amazonaws.com/assets/new_images/a8d4f6e4-40b8-4983-ba9b-8aaa6d3399e2.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYL4XK7BB2RNDOA72%2F20260719%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260719T005730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=f88162e1e90c4d3bd48a03868edc147be16adb00e14eea75b14ae84b198a39f8
-      youtubeUrl: http://www.youtube.com/watch?v=8Gj9tR4MXsg
-    - id: _ex004
-      name: Corner pec stretch
-      notes: >-
-        Stand facing the corner with your arms up and your elbows in line with
-        your shoulders. Lean your body in towards the corner to feel a stretch.
-      sets: 1
-      reps: 5
-      workTime: 30
-      restTime: 0
-      images:
-        - >-
-          https://healthcareblocks-storage-prompttherapy-1698.s3.us-west-2.amazonaws.com/19870/de13508b-cb16-4f46-9052-c49e2ddf056d.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARVSXA3ZDLKKEKKRS%2F20260719%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260719T005730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=5ea79689ee4bebfa70a6cfbc5860464ecd9cbcfc6d62914753c2b33a2eae8257
-      youtubeUrl: http://www.youtube.com/watch?v=SdjsqyTiHcc
+          https://osteopathyca.com/sitepad-data/uploads/2026/05/Doorway-Pec-Stretch.jpg
+      youtubeUrl: ''
+      restBetweenSets: 0
     - id: _ex005
       name: Sidelying Internal Rotation Stretch (Sleeper Stretch)
       notes: >-
-        Lie on your side with the affected arm on the bottom. Use your
-        unaffected arm to gently draw your affected forearm towards the table or
-        bed.
+        Lie on your side with the affected arm on the bottom. Bend the arm at
+        the elbow so the forearm points up toward the ceiling. Use your
+        unaffected arm to gently draw your affected forearm down towards the
+        bed. Crucial Rule: Stop stretching before you hit the 45-degree sharp
+        pain threshold.
+      sets: 3
+      reps: 1
+      workTime: 30
+      restTime: 15
+      images:
+        - >-
+          https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_cUJ_2HkMTa2noNwsM9-piRrdWMzSgBT4RdcqPdSNYVcEP7HbtQva3Ggq&s=10
+      youtubeUrl: ''
+  transitionTime: 10
+- id: _cy2bg41i5
+  name: Low Back Pain
+  transitionTime: 20
+  exercises:
+    - id: _cx85fgcbd
+      name: Supine Piriformis Stretch
+      notes: >-
+        Lie flat on your back and bend your knees. Keep your arms at your sides
+        with your palms facing the ceiling. Cross the injured leg over your
+        other leg and rest the ankle of your affected leg on the knee of your
+        healthy leg. Grab your bent knee with one hand and your resting ankle
+        with the other hand and slowly pull towards your body. Hold the stretch
+        for the specified period of time. You should feel a stretch in your
+        affected leg. Repeat for the desired number of reps.
       sets: 1
       reps: 5
       workTime: 30
-      restTime: 0
+      restTime: 5
+      images:
+        - https://www.vissco.com/wp-content/uploads/2020/05/untitled-1335.jpg
+        - >-
+          https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgHaGn0BNkGbIMu3oJ616mSBqwfdzOM8_DmKa4Y6xnDJ_gfJxVYNUGe2o&s=10
+      youtubeUrl: ''
+    - id: _xaqlbbviq
+      name: Supine Ball Squeeze
+      notes: >-
+        Ball, Isometric
+
+
+        Lie on your back and bend your legs with a ball between your knees.
+        Squeeze the ball with your knees and hold. Hold for the desired amount
+        of time.
+      sets: 2
+      reps: 10
+      workTime: 5
+      restTime: 5
       images:
         - >-
-          https://ptsdev.s3.amazonaws.com/assets/new_images/e18a3012-2ea2-486d-96fd-c76477d58484.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYL4XK7BB2RNDOA72%2F20260719%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260719T005730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=600d3e830f159878181556213891ed331826ae36fcb2a38a820fbbe1cf04b388
+          https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaOcIqM-Le3yr-CPUXcgO0-yC_WLnHXjjIMg2_VyZUwdE57G9QS0K7s4le&s=10
+      youtubeUrl: ''
+    - id: _o1i2cozju
+      name: Sidelying Clams with an Elastic Band Elastic Band
+      notes: >-
+        Lie on your side with your knees bent and an elastic band wrapped around
+        your knees. Lift up your top knee while keeping your feet together as
+        shown. Try not to let your pelvis roll back during the lifting movement
+        and keep your abs engaged. Then return to the starting position. Repeat
+        for the desired number of reps and switch sides as instructed by your
+        therapist.
+      sets: 2
+      reps: 10
+      workTime: 5
+      restTime: 5
+      images:
         - >-
-          https://ptsdev.s3.amazonaws.com/assets/new_images/b45ebcd3-da8e-43de-8ade-587a79da3a33.jpg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAYL4XK7BB2RNDOA72%2F20260719%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260719T005730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=1800&X-Amz-Signature=5fe2718383ff5a4b11b65cf45fe58282f0ad487f789dd72f6954998eebc1593d
-      youtubeUrl: http://www.youtube.com/watch?v=clqjaMIRWfM
-  transitionTime: 2
-- id: _q6toestvo
-  name: ''
+          https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoddK2hNqXTwAtTWJD9uFaoBVl7YMKv3RGUlPDhVMtl40ZEiPleCRDvK6o&s=10
+      youtubeUrl: ''
+- id: _ku8spezwu
+  name: Sample for Test
   transitionTime: 5
   exercises:
-    - id: _gnm1thuoa
-      name: Pushups
-      notes: ''
-      sets: 2
-      reps: 15
-      workTime: 30
-      restTime: 10
-      restBetweenSets: 60
+    - id: _7fgdptlrc
+      name: Exercise 1
+      notes: this is test script for exercise 1
+      sets: 1
+      reps: 3
+      workTime: 5
+      restTime: 5
       images: []
+      youtubeUrl: ''
+    - id: _w2ox26a4o
+      name: Exercise 2
+      notes: test for ex 2
+      sets: 2
+      reps: 3
+      workTime: 5
+      restTime: 5
+      images: []
+      youtubeUrl: ''
+- id: _at9ftpreb
+  name: Shoulder PT 3x per week
+  transitionTime: 20
+  exercises:
+    - id: _ex002
+      name: Wall slides with roller
+      notes: >-
+        Face the wall and start with a foam roller (or just your hands) around
+        wrist height. Lean slightly into the roller while sliding your arms up.
+        Keep your elbows slightly bent and close to your body—do not flare them
+        out.
+      sets: 3
+      reps: 10
+      workTime: 10
+      restTime: 5
+      restBetweenSets: 0
+      images:
+        - >-
+          https://liftmanual.com/wp-content/uploads/2023/04/serratus-wall-slide.jpg
+      youtubeUrl: ''
+    - id: _ex007
+      name: Prone Ts (Lower Trapezius)
+      notes: >-
+        Lie face down on your bed with your right arm hanging off the edge. 
+
+        Keep the arm straight and lift it directly out to the side until it is
+        parallel with your body, squeezing your shoulder blade toward your
+        spine. 
+
+        Keep your thumb pointed at the ceiling.
+      sets: 3
+      reps: 10
+      workTime: 30
+      restTime: 5
+      restBetweenSets: 0
+      images:
+        - https://s3assets.skimble.com/assets/2655120/image_full.jpg
       youtubeUrl: ''
